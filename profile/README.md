@@ -4,5 +4,5 @@ Hello! We are PropMesh! PropMesh is a better internet that anyone can use with v
 > The mentioned Pros Browser may not be released as it is indev but will be released soon.
 
 
-### Domain Status
+### Domain Status (Accepted/Waiting/Error)
 <p id="domainstatus">Waiting</p>
