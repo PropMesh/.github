@@ -5,4 +5,4 @@ Hello! We are PropMesh! PropMesh is a better internet that anyone can use with v
 
 
 ### Domain Status
-<p id="domainstatus"></p>
+<p id="domainstatus">Waiting</p>
